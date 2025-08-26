@@ -1,0 +1,88 @@
+body { 
+font-family: sans-serif; 
+text-align: center;  
+}
+body.light {
+  background: #fff;
+  color: #000;
+}
+body.dark {
+  background: #222;
+  color: #fff;
+}
+#bang { 
+display: grid; 
+gap: 2px; 
+margin: 20px auto; 
+justify-content: center;
+ width: max-content;
+
+/*Nền xám*/
+  background: #aaa;
+  padding: 6px;      
+  box-sizing: border-box;
+/*Hiệu ứng 3D*/
+  border: 4px solid #777;
+  border-top-color: #eee;   
+  border-left-color: #eee;
+  border-right-color: #555; 
+  border-bottom-color: #555;
+  }
+.o {
+  width: 30px; 
+  height: 30px; 
+  background: #ccc; 
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+  cursor: pointer;
+  font-weight: bold; 
+  user-select: none;
+  background: #ccc;
+
+  /*3D*/
+  border: 2px solid #777;
+  border-top-color: #fff;
+  border-left-color: #fff;
+  border-right-color: #555;
+  border-bottom-color: #555;
+}
+.o.mo { 
+background: #fff; 
+border: 2px solid #777;
+  border-top-color: #555;
+  border-left-color: #555;
+  border-right-color: #fff;
+  border-bottom-color: #fff;
+cursor: default; 
+}
+.o.min { 
+background: red; 
+}
+.o.co { 
+background: orange; 
+}
+
+/* Giao diện tối – override màu các ô */
+body.dark .o {
+  background: #717070;
+  border: 2px solid #333;
+  border-top-color: #777;
+  border-left-color: #777;
+  border-right-color: #222;
+  border-bottom-color: #222;
+}
+body.dark .o.mo {
+  background: #333;
+  border: 2px solid #333;
+  border-top-color: #111;
+  border-left-color: #111;
+  border-right-color: #666;
+  border-bottom-color: #666;
+}
+body.dark .o.min {
+  background: #900;
+}
+body.dark .o.co {
+  background: #c60;
+}

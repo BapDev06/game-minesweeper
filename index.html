@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Game Dò Mìn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+<h2>Game Dò Mìn</h2>
+<label>Hàng: <input id="soHang" type="number" value="8" min="5" max="20"></label>
+<label>Cột: <input id="soCot" type="number" value="8" min="5" max="20"></label>
+<label>Độ khó:
+<select id="capDo">
+  <option value="de">Dễ</option>
+  <option value="tb">Trung bình</option>
+  <option value="kho">Khó</option>
+</select>
+</label>
+<label>Giao diện:
+<select id="giaoDien">
+  <option value="light">Sáng</option>
+  <option value="dark">Tối</option>
+</select>
+</label>
+<button onclick="batDau()">Bắt đầu</button>
+<h3>Hướng dẫn chơi</h3>
+  <ul>
+    <p>Nhấn vào một ô để mở. Nếu ô đó chứa mìn → thua ngay.</p>
+    <p>Nhấn chuột phải để <b>đặt cờ</b> đánh dấu vị trí nghi ngờ có mìn.</p>
+    <p>Con số trong ô cho biết có bao nhiêu mìn ở các ô gần đó.</p>
+    <p>Mục tiêu: mở hết tất cả các ô <b>không có mìn</b>.</p>
+    <p>Chọn "Độ khó" để thay đổi số lượng mìn trong bàn cờ.</p>
+    <p>Có thể chuyển "Giao diện" sang chế độ sáng/tối để chơi thoải mái hơn.</p>
+  </ul>
+</div>
+<p>Số Mìn: <span id="soMinConLai">0</span></p>
+<div id="bang"></div>
+<h3>Bảng xếp hạng</h3>
+<div class="diem">
+  <ol id="bangXepHang"></ol>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
